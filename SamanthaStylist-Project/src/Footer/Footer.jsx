@@ -21,7 +21,16 @@ function Footer() {
 
       <div className={styles.bottomRow}>
         <span className={styles.left}>© 2026</span>
-        <span className={styles.center}>Developed by Creators Blueprint</span>
+        <span className={styles.center}>
+          <a
+            href="https://daydream.ae"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "inherit", textDecoration: "none", opacity: 0.72 }}
+          >
+            Built by Daydream
+          </a>
+        </span>
 
         <div className={styles.socials}>
           <a
